@@ -1,0 +1,18 @@
+table{
+    width: 800px;
+    height: 350px;
+    text-align: center;
+    border: 2px solid white;
+    margin-top: 100px;
+    margin-left: 400px;
+    
+    
+}
+
+
+button{
+    width: 150px;
+    height: 20px;
+    color: #fff;
+    border: none;
+}
